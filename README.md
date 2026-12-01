@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi there 🐒
+
+🤖 I'm a PhD student at Edinburgh Uni Informatics - <a href="https://www.epcc.ed.ac.uk">EPCC</a>
+ 
+🌱 I am working to enable the <a href="https://github.com/dvalters/HAIL-CAESAR">HAIL-CAESAR</a> flood model on GPUs and *other things*
 
 <!--
 **gindoug/gindoug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
